@@ -22,7 +22,7 @@ allprojects {
 Add the dependencies:
 
 ```gradle
-implementation 'com.github.nsure-ai:android-sdk:1.5.0'
+implementation 'com.github.nsure-ai:android-sdk:1.5.1'
 implementation 'com.fingerprint.android:sdk:4.3.0'
 implementation 'com.android.volley:volley:1.2.1'
 implementation 'com.google.code.gson:gson:2.15.0'
